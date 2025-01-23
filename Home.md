@@ -1,3 +1,3 @@
-# [BAOBAB] Backend Server
+# [BAOBAB] Backend Wiki
 ---------
 
